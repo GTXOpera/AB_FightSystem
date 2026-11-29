@@ -226,8 +226,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   PlayerState: 0
-  AnimState: 0
   JUMP: 680
+  SPEED: 3
   ground: 0
   rival: 0
   otherPlayer: 0

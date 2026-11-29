@@ -1,0 +1,1576 @@
+fileFormatVersion: 2
+guid: 4506a51979ac85e47a3a6fa9b67dfd0c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2917604513502974763
+    second: WalkBSheet_0
+  - first:
+      213: 1016867922428806546
+    second: WalkBSheet_1
+  - first:
+      213: -1268415546850992281
+    second: WalkBSheet_2
+  - first:
+      213: 2782324561281036948
+    second: WalkBSheet_3
+  - first:
+      213: -6991836692879188555
+    second: WalkBSheet_4
+  - first:
+      213: 7333226552599958149
+    second: WalkBSheet_5
+  - first:
+      213: -3430139442526658478
+    second: WalkBSheet_6
+  - first:
+      213: 3152604529725907962
+    second: WalkBSheet_7
+  - first:
+      213: -8810862820587305981
+    second: WalkBSheet_8
+  - first:
+      213: 2264447151795666046
+    second: WalkBSheet_9
+  - first:
+      213: -4017250440978703569
+    second: WalkBSheet_10
+  - first:
+      213: -5871018514851196514
+    second: WalkBSheet_11
+  - first:
+      213: 8934590389356705829
+    second: WalkBSheet_12
+  - first:
+      213: -5741094426335946635
+    second: WalkBSheet_13
+  - first:
+      213: 8559102260971456392
+    second: WalkBSheet_14
+  - first:
+      213: -4585651770636874184
+    second: WalkBSheet_15
+  - first:
+      213: 6974411863529822427
+    second: WalkBSheet_16
+  - first:
+      213: 5587825589024511672
+    second: WalkBSheet_17
+  - first:
+      213: -4399921464216670363
+    second: WalkBSheet_18
+  - first:
+      213: -4260068197872314621
+    second: WalkBSheet_19
+  - first:
+      213: 3231495118385961137
+    second: WalkBSheet_20
+  - first:
+      213: 7014421691379852079
+    second: WalkBSheet_21
+  - first:
+      213: 719178076066247465
+    second: WalkBSheet_22
+  - first:
+      213: 7257443073109500993
+    second: WalkBSheet_23
+  - first:
+      213: 5719863331936387782
+    second: WalkBSheet_24
+  - first:
+      213: 3383724975844003030
+    second: WalkBSheet_25
+  - first:
+      213: 482351624076874031
+    second: WalkBSheet_26
+  - first:
+      213: 2273775790620080004
+    second: WalkBSheet_27
+  - first:
+      213: -3610148945056176678
+    second: WalkBSheet_28
+  - first:
+      213: 1840806819479223400
+    second: WalkBSheet_29
+  - first:
+      213: 924377975748713781
+    second: WalkBSheet_30
+  - first:
+      213: -3504124388923614536
+    second: WalkBSheet_31
+  - first:
+      213: -3537365369867396976
+    second: WalkBSheet_32
+  - first:
+      213: 6933564965390248636
+    second: WalkBSheet_33
+  - first:
+      213: -5675401833352315384
+    second: WalkBSheet_34
+  - first:
+      213: -710117135254054768
+    second: WalkBSheet_35
+  - first:
+      213: -729030001117444790
+    second: WalkBSheet_36
+  - first:
+      213: 2063237695711049797
+    second: WalkBSheet_37
+  - first:
+      213: 4274544869781675347
+    second: WalkBSheet_38
+  - first:
+      213: -6429876015872261527
+    second: WalkBSheet_39
+  - first:
+      213: 8464274548785552020
+    second: WalkBSheet_40
+  - first:
+      213: 4200182435488562164
+    second: WalkBSheet_41
+  - first:
+      213: 4849988954901682415
+    second: WalkBSheet_42
+  - first:
+      213: 7620319833479786750
+    second: WalkBSheet_43
+  - first:
+      213: -7633605129116097833
+    second: WalkBSheet_44
+  - first:
+      213: 8974714941490043474
+    second: WalkBSheet_45
+  - first:
+      213: 2537029934258393605
+    second: WalkBSheet_46
+  - first:
+      213: 5455282475740044390
+    second: WalkBSheet_47
+  - first:
+      213: -6691271152750865237
+    second: WalkBSheet_48
+  - first:
+      213: 897218019296742647
+    second: WalkBSheet_49
+  - first:
+      213: 3590200437803317890
+    second: WalkBSheet_50
+  - first:
+      213: -8994265412951033977
+    second: WalkBSheet_51
+  - first:
+      213: 8292982074759439863
+    second: WalkBSheet_52
+  - first:
+      213: 5937572634370594338
+    second: WalkBSheet_53
+  - first:
+      213: 2537466389103074031
+    second: WalkBSheet_54
+  - first:
+      213: 7714815616458284308
+    second: WalkBSheet_55
+  - first:
+      213: 622080527200087118
+    second: WalkBSheet_56
+  - first:
+      213: 9140345057437456311
+    second: WalkBSheet_57
+  - first:
+      213: 931204862368518788
+    second: WalkBSheet_58
+  - first:
+      213: 3157796367566298695
+    second: WalkBSheet_59
+  - first:
+      213: -8813422964218721016
+    second: WalkBSheet_60
+  - first:
+      213: -2034598467657940324
+    second: WalkBSheet_61
+  - first:
+      213: -6865553179931673494
+    second: WalkBSheet_62
+  - first:
+      213: -9105904442235029229
+    second: WalkBSheet_63
+  - first:
+      213: -5156185786648820554
+    second: WalkBSheet_64
+  - first:
+      213: -9151258233393165125
+    second: WalkBSheet_65
+  - first:
+      213: -4323589314578458339
+    second: WalkBSheet_66
+  - first:
+      213: -970067531762763046
+    second: WalkBSheet_67
+  - first:
+      213: 7535050692532180578
+    second: WalkBSheet_68
+  - first:
+      213: -783798892366897383
+    second: WalkBSheet_69
+  - first:
+      213: 7804756762959032144
+    second: WalkBSheet_70
+  - first:
+      213: 6299245087381319406
+    second: WalkBSheet_71
+  - first:
+      213: -266788899783213886
+    second: WalkBSheet_72
+  - first:
+      213: 3241937266431902772
+    second: WalkBSheet_73
+  - first:
+      213: -5937507823625707008
+    second: WalkBSheet_74
+  - first:
+      213: -7530441078938261445
+    second: WalkBSheet_75
+  - first:
+      213: -8447424354159377650
+    second: WalkBSheet_76
+  - first:
+      213: 830751398644326242
+    second: WalkBSheet_77
+  - first:
+      213: 8601482555507573158
+    second: WalkBSheet_78
+  - first:
+      213: -7175834904766539904
+    second: WalkBSheet_79
+  - first:
+      213: -5705205332995161122
+    second: WalkBSheet_80
+  - first:
+      213: 5299641756432629811
+    second: WalkBSheet_81
+  - first:
+      213: 6527262386384587165
+    second: WalkBSheet_82
+  - first:
+      213: 1816186451702422553
+    second: WalkBSheet_83
+  - first:
+      213: 666223656829416033
+    second: WalkBSheet_84
+  - first:
+      213: 7451190557086715717
+    second: WalkBSheet_85
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: WalkBSheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 8000
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dc249137269287d0800000000000000
+      internalID: -2917604513502974763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_1
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 8000
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 295cbd3ecf3ac1e00800000000000000
+      internalID: 1016867922428806546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_2
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 8000
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76f1d5ec7cea56ee0800000000000000
+      internalID: -1268415546850992281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_3
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 8000
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4923005727dcc9620800000000000000
+      internalID: 2782324561281036948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_4
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 8000
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bdd469729108fe90800000000000000
+      internalID: -6991836692879188555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 7200
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582de2d42bad4c560800000000000000
+      internalID: 7333226552599958149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_6
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 7200
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2506426c952b560d0800000000000000
+      internalID: -3430139442526658478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_7
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 7200
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af3a997dd1d40cb20800000000000000
+      internalID: 3152604529725907962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_8
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 7200
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 304823652f689b580800000000000000
+      internalID: -8810862820587305981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_9
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 7200
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7cfc6fdfaeec6f10800000000000000
+      internalID: 2264447151795666046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 6400
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2bdeab120cdf38c0800000000000000
+      internalID: -4017250440978703569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_11
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 6400
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e919d8844c3f58ea0800000000000000
+      internalID: -5871018514851196514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_12
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 6400
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 528b9332f9a0efb70800000000000000
+      internalID: 8934590389356705829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_13
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 6400
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 578554079098350b0800000000000000
+      internalID: -5741094426335946635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_14
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 6400
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8874275882a08c670800000000000000
+      internalID: 8559102260971456392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5600
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83e4c8ba20e7c50c0800000000000000
+      internalID: -4585651770636874184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_16
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 5600
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd817fa43a61ac060800000000000000
+      internalID: 6974411863529822427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_17
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 5600
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6d4a484c1fb8d40800000000000000
+      internalID: 5587825589024511672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_18
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 5600
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56fafb57db650f2c0800000000000000
+      internalID: -4399921464216670363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_19
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 5600
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 307d1ea7b8231e4c0800000000000000
+      internalID: -4260068197872314621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4800
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8ddc060b398dc20800000000000000
+      internalID: 3231495118385961137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_21
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 4800
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f23ad734d5b385160800000000000000
+      internalID: 7014421691379852079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_22
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 4800
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9237d2a56a80bf900800000000000000
+      internalID: 719178076066247465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_23
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 4800
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 144af4ef50e97b460800000000000000
+      internalID: 7257443073109500993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_24
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 4800
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2c9df2569016f40800000000000000
+      internalID: 5719863331936387782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_25
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4000
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dc8cc210f765fe20800000000000000
+      internalID: 3383724975844003030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_26
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 4000
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f215fe91f38a1b600800000000000000
+      internalID: 482351624076874031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_27
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 4000
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487facad8031e8f10800000000000000
+      internalID: 2273775790620080004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_28
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 4000
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5ecaf69ac26edc0800000000000000
+      internalID: -3610148945056176678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_29
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 4000
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86cfc2f9c0cdb8910800000000000000
+      internalID: 1840806819479223400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3200
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d52b21fdc04dc00800000000000000
+      internalID: 924377975748713781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_31
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 3200
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8badc651f69de5fc0800000000000000
+      internalID: -3504124388923614536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_32
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 3200
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 098194810f0c8eec0800000000000000
+      internalID: -3537365369867396976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_33
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 3200
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbaed25b998f83060800000000000000
+      internalID: 6933564965390248636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_34
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 3200
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80e3f652a1cec31b0800000000000000
+      internalID: -5675401833352315384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2400
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09893445a382526f0800000000000000
+      internalID: -710117135254054768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_36
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 2400
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a45cac89317f1e5f0800000000000000
+      internalID: -729030001117444790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_37
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 2400
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5487d04b0c712ac10800000000000000
+      internalID: 2063237695711049797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_38
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 2400
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d1ecb59eb325b30800000000000000
+      internalID: 4274544869781675347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_39
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 2400
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962412c94dd74c6a0800000000000000
+      internalID: -6429876015872261527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1600
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49a1eb14bd4277570800000000000000
+      internalID: 8464274548785552020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_41
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1600
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fb712bebab0a4a30800000000000000
+      internalID: 4200182435488562164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_42
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1600
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe89b75124f9e4340800000000000000
+      internalID: 4849988954901682415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_43
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 1600
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef03d6da380d0c960800000000000000
+      internalID: 7620319833479786750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_44
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 1600
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d26f63649cff0690800000000000000
+      internalID: -7633605129116097833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_45
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a97ef60b79c8c70800000000000000
+      internalID: 8974714941490043474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_46
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 800
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50211009847553320800000000000000
+      internalID: 2537029934258393605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_47
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 800
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c16e3228e05bb40800000000000000
+      internalID: 5455282475740044390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_48
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 800
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba45774a654d323a0800000000000000
+      internalID: -6691271152750865237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_49
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 800
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fc034ee80f837c00800000000000000
+      internalID: 897218019296742647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WalkBSheet_50
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28af7b7c644f2d130800000000000000
+      internalID: 3590200437803317890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5989277d3d977d44782d5daa2fc7a320
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":11.0},"gridSpriteSize":{"x":800.0,"y":800.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      WalkBSheet_0: -2917604513502974763
+      WalkBSheet_1: 1016867922428806546
+      WalkBSheet_10: -4017250440978703569
+      WalkBSheet_11: -5871018514851196514
+      WalkBSheet_12: 8934590389356705829
+      WalkBSheet_13: -5741094426335946635
+      WalkBSheet_14: 8559102260971456392
+      WalkBSheet_15: -4585651770636874184
+      WalkBSheet_16: 6974411863529822427
+      WalkBSheet_17: 5587825589024511672
+      WalkBSheet_18: -4399921464216670363
+      WalkBSheet_19: -4260068197872314621
+      WalkBSheet_2: -1268415546850992281
+      WalkBSheet_20: 3231495118385961137
+      WalkBSheet_21: 7014421691379852079
+      WalkBSheet_22: 719178076066247465
+      WalkBSheet_23: 7257443073109500993
+      WalkBSheet_24: 5719863331936387782
+      WalkBSheet_25: 3383724975844003030
+      WalkBSheet_26: 482351624076874031
+      WalkBSheet_27: 2273775790620080004
+      WalkBSheet_28: -3610148945056176678
+      WalkBSheet_29: 1840806819479223400
+      WalkBSheet_3: 2782324561281036948
+      WalkBSheet_30: 924377975748713781
+      WalkBSheet_31: -3504124388923614536
+      WalkBSheet_32: -3537365369867396976
+      WalkBSheet_33: 6933564965390248636
+      WalkBSheet_34: -5675401833352315384
+      WalkBSheet_35: -710117135254054768
+      WalkBSheet_36: -729030001117444790
+      WalkBSheet_37: 2063237695711049797
+      WalkBSheet_38: 4274544869781675347
+      WalkBSheet_39: -6429876015872261527
+      WalkBSheet_4: -6991836692879188555
+      WalkBSheet_40: 8464274548785552020
+      WalkBSheet_41: 4200182435488562164
+      WalkBSheet_42: 4849988954901682415
+      WalkBSheet_43: 7620319833479786750
+      WalkBSheet_44: -7633605129116097833
+      WalkBSheet_45: 8974714941490043474
+      WalkBSheet_46: 2537029934258393605
+      WalkBSheet_47: 5455282475740044390
+      WalkBSheet_48: -6691271152750865237
+      WalkBSheet_49: 897218019296742647
+      WalkBSheet_5: 7333226552599958149
+      WalkBSheet_50: 3590200437803317890
+      WalkBSheet_6: -3430139442526658478
+      WalkBSheet_7: 3152604529725907962
+      WalkBSheet_8: -8810862820587305981
+      WalkBSheet_9: 2264447151795666046
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

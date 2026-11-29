@@ -23,20 +23,7 @@ public class PlayerController : MonoBehaviour
         Air
     }
 
-    public enum ANIM
-    {
-        Idle,
-        Walk,
-        Crouch,
-        Jump,
-        Block,
-        Jab,
-        Kick
-    }
-
     public STATES PlayerState;
-    public ANIM AnimState;
-
     private Rigidbody2D rb;
     private BoxCollider2D pyr;
     private SpriteRenderer cl;
@@ -45,7 +32,7 @@ public class PlayerController : MonoBehaviour
     private Animator animator;
 
     public float JUMP = 680f;
-    private float SPEED = 8f;
+    public float SPEED = 8f;
     public bool ground;
     public bool rival;
     public bool otherPlayer;
@@ -72,7 +59,6 @@ public class PlayerController : MonoBehaviour
         walkInput = playerinput.actions["Move"].ReadValue<Vector2>();
         UpdateState();
 
-        stateName = AnimState.ToString();
 
         // Debug.Log(rb.linearVelocity);
         // Debug.Log(PlayerState);
@@ -107,10 +93,26 @@ public class PlayerController : MonoBehaviour
                 walk();
                 jump();
                 NormalAttack();
-                cl.color = Color.green; //verde
+                if (playerinput.actions["Move"].activeControl == Keyboard.current.rightArrowKey)
+                {
+                    animator.SetBool("WalkF", true);
+                    animator.SetBool("WalkB", false);
+
+                }
+
+                else if (playerinput.actions["Move"].activeControl == Keyboard.current.leftArrowKey)
+                {
+                    animator.SetBool("WalkF", false);
+                    animator.SetBool("WalkB", true);
+                }
+
+                animator.SetBool("Moving", true);
+
                 break;
             case STATES.NormalAttack:
                 NormalAttack();
+                rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+
                 // playerinput.actions.Disable();
                 // animator.SetBool("zkey", true);
                 break;
@@ -133,7 +135,7 @@ public class PlayerController : MonoBehaviour
                 rb.linearVelocity = new Vector2(rb.linearVelocity.x, rb.linearVelocity.y);
                 cl.color = Color.blue; //azul
                 break;
-        } 
+        }
     }
 
     private void UpdateState()
@@ -261,7 +263,9 @@ public class PlayerController : MonoBehaviour
 
     public void walk()
     {
+        var moveInput = playerinput.actions["Move"];
         rb.linearVelocity = new Vector2(walkInput.x * SPEED, rb.linearVelocity.y);
+
     }
 
     public void crouch()

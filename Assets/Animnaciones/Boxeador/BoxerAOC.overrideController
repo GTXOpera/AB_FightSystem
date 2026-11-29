@@ -13,3 +13,7 @@ AnimatorOverrideController:
     m_OverrideClip: {fileID: 7400000, guid: 86a97d0fbef3cd6448ef384386572585, type: 2}
   - m_OriginalClip: {fileID: 7400000, guid: f733998b0a7e46a46a6880ae6a1b83c3, type: 2}
     m_OverrideClip: {fileID: 7400000, guid: 7364a7f8b21786b4eb0ff11e7bf42127, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 61762df5da4be9f43ab12ec79fbb3da6, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 8bd7d07e2ccab3045b5bdc73ebf51f79, type: 2}
+  - m_OriginalClip: {fileID: 7400000, guid: 81212d98223bb974983454559122e5ed, type: 2}
+    m_OverrideClip: {fileID: 7400000, guid: 467a3a7b59fefc0438d709ba3e73e6a0, type: 2}
