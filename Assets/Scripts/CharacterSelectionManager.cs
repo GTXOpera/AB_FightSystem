@@ -79,6 +79,8 @@ public class CharacterSelectionManager : MonoBehaviour
     }
     public void SetMusicVolume(float volume)
     {
+        Debug.Log("Valor recibido por Music Slider: " + volume);
+
         audioMixer.SetFloat("MusicVolume",
             volume > 0.0001f ? Mathf.Log10(volume) * 20 : -80f);
     }
