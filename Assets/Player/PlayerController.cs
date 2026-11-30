@@ -25,19 +25,21 @@ public class PlayerController : MonoBehaviour
 
     public STATES PlayerState;
     private Rigidbody2D rb;
-    private BoxCollider2D pyr;
     private SpriteRenderer cl;
     private PlayerInput playerinput;
     private Vector2 walkInput;
     private Animator animator;
+    public Transform rival;
 
     public float JUMP = 680f;
     public float SPEED = 8f;
+    public float HP = 100;
+
     public bool ground;
-    public bool rival;
-    public bool otherPlayer;
     private bool crouched;
-    public bool invert = false;
+    public bool invertCtr = false;
+    public bool ctrls = true;
+    public bool mirror = false;
     string stateName;
     void Start()
     {
@@ -46,10 +48,11 @@ public class PlayerController : MonoBehaviour
         playerinput = GetComponent<PlayerInput>();
         animator = GetComponent<Animator>();
 
-        if (invert)
+        if (invertCtr)
         {
-            SPEED = -8;
+            SPEED = -SPEED;
         }
+
     }
 
     // Update is called once per frame
@@ -58,6 +61,20 @@ public class PlayerController : MonoBehaviour
         GroundCheck();
         walkInput = playerinput.actions["Move"].ReadValue<Vector2>();
         UpdateState();
+        RivalCheck();
+
+        if (!ctrls)
+        {
+            playerinput.actions.Disable();
+            SPEED = 0;
+            JUMP = 0;
+        }
+        else
+        {
+            playerinput.actions.Enable();
+            SPEED = 3;
+            JUMP = 680;
+        }
 
 
         // Debug.Log(rb.linearVelocity);
@@ -66,6 +83,8 @@ public class PlayerController : MonoBehaviour
 
     private void FixedUpdate()
     {
+
+
 
         if (animator.GetCurrentAnimatorStateInfo(0).IsName("Jab") || animator.GetCurrentAnimatorStateInfo(0).IsName("Kick"))
         {
@@ -93,19 +112,6 @@ public class PlayerController : MonoBehaviour
                 walk();
                 jump();
                 NormalAttack();
-                if (playerinput.actions["Move"].activeControl == Keyboard.current.rightArrowKey)
-                {
-                    animator.SetBool("WalkF", true);
-                    animator.SetBool("WalkB", false);
-
-                }
-
-                else if (playerinput.actions["Move"].activeControl == Keyboard.current.leftArrowKey)
-                {
-                    animator.SetBool("WalkF", false);
-                    animator.SetBool("WalkB", true);
-                }
-
                 animator.SetBool("Moving", true);
 
                 break;
@@ -266,6 +272,41 @@ public class PlayerController : MonoBehaviour
         var moveInput = playerinput.actions["Move"];
         rb.linearVelocity = new Vector2(walkInput.x * SPEED, rb.linearVelocity.y);
 
+        if (!mirror)
+        {
+            if (playerinput.actions["Move"].activeControl == Keyboard.current.rightArrowKey)
+            {
+                animator.SetBool("WalkF", true);
+                animator.SetBool("WalkB", false);
+
+            }
+
+            else if (playerinput.actions["Move"].activeControl == Keyboard.current.leftArrowKey)
+            {
+                animator.SetBool("WalkF", false);
+                animator.SetBool("WalkB", true);
+            }
+
+        }
+
+        else
+        {
+            if (playerinput.actions["Move"].activeControl == Keyboard.current.rightArrowKey)
+            {
+                animator.SetBool("WalkF", false);
+                animator.SetBool("WalkB", true);
+
+            }
+
+            else if (playerinput.actions["Move"].activeControl == Keyboard.current.leftArrowKey)
+            {
+                animator.SetBool("WalkF", true);
+                animator.SetBool("WalkB", false);
+            }
+
+        }
+
+
     }
 
     public void crouch()
@@ -325,18 +366,46 @@ public class PlayerController : MonoBehaviour
 
     private void GroundCheck()
     {
-        float raylength = 3.2f;
+        float raylength = 3.01f;
+
+        RaycastHit2D hit;
 
         Ray ray = new Ray(transform.position, Vector2.down);
+
         Debug.DrawRay(ray.origin, ray.direction * raylength, Color.green);
 
-        ground = Physics2D.Raycast(ray.origin, ray.direction, raylength);
+        hit = Physics2D.Raycast(ray.origin, ray.direction, raylength);
 
+        if (hit.collider != null && hit.collider.CompareTag("Ground"))
+        {
+            ground = true;
+        }
+        else
+        {
+            ground = false;
+        }
+
+        
     }
 
-    private void RivalCheck()
+    public void RivalCheck()
     {
 
+        float pos = rival.position.x - transform.position.x;
+
+        if (pos < 0)
+        {
+            transform.rotation = Quaternion.Euler(0f, 180f, 0f);
+            mirror = true;
+
+        }
+
+        else if (pos > 0)
+        {
+            transform.rotation = Quaternion.Euler(0f, 0f, 0f);
+            mirror = false;
+        }
     }
+
 
 }
