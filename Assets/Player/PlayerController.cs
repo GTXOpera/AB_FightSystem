@@ -23,6 +23,7 @@ public class PlayerController : MonoBehaviour
         Air
     }
 
+
     public STATES PlayerState;
     private Rigidbody2D rb;
     private SpriteRenderer cl;
@@ -34,12 +35,15 @@ public class PlayerController : MonoBehaviour
     public float JUMP = 680f;
     public float SPEED = 8f;
     public float HP = 100;
+    public float CurrentHP { get; private set; }
 
     public bool ground;
     private bool crouched;
     public bool invertCtr = false;
     public bool ctrls = true;
     public bool mirror = false;
+    public bool block = false;
+
     string stateName;
     void Start()
     {
@@ -47,6 +51,8 @@ public class PlayerController : MonoBehaviour
         cl = GetComponent<SpriteRenderer>();
         playerinput = GetComponent<PlayerInput>();
         animator = GetComponent<Animator>();
+
+        CurrentHP = HP;
 
         if (invertCtr)
         {
@@ -332,10 +338,12 @@ public class PlayerController : MonoBehaviour
         if (playerinput.actions["Block"].IsPressed() && ground)
         {
             playerinput.actions["Jump"].Disable();
+            block = true;
         }
         else
         {
             playerinput.actions["Jump"].Enable();
+            block = false;
         }
     }
 
@@ -385,7 +393,7 @@ public class PlayerController : MonoBehaviour
             ground = false;
         }
 
-        
+
     }
 
     public void RivalCheck()
@@ -407,5 +415,22 @@ public class PlayerController : MonoBehaviour
         }
     }
 
+    public void HPTakeDamage(float damage)
+    {
+
+        if (!block)
+        {
+            CurrentHP -= damage;
+        }
+        else
+        {
+            damage *= 1 - 0.25f;
+
+            CurrentHP -= damage;
+        }
+
+        CurrentHP = Mathf.Clamp(CurrentHP, 0, HP);
+
+    }
 
 }
