@@ -1,5 +1,8 @@
 using System;
+using System.Collections.Generic;
 using System.Data.Common;
+using System.Net.Security;
+using Mono.Cecil;
 using NUnit.Framework;
 using UnityEditor.Animations;
 using UnityEditor.Build;
@@ -31,6 +34,8 @@ public class PlayerController : MonoBehaviour
     private Vector2 walkInput;
     private Animator animator;
     public Transform rival;
+    private PlayerMoves playerMoves;
+
 
     public float JUMP = 680f;
     public float SPEED = 8f;
@@ -44,7 +49,6 @@ public class PlayerController : MonoBehaviour
     public bool mirror = false;
     public bool block = false;
 
-    string stateName;
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
@@ -52,6 +56,7 @@ public class PlayerController : MonoBehaviour
         playerinput = GetComponent<PlayerInput>();
         animator = GetComponent<Animator>();
 
+        playerMoves = GetComponent<PlayerMoves>();
         CurrentHP = HP;
 
         if (invertCtr)
@@ -68,7 +73,6 @@ public class PlayerController : MonoBehaviour
         walkInput = playerinput.actions["Move"].ReadValue<Vector2>();
         UpdateState();
         RivalCheck();
-
         if (!ctrls)
         {
             playerinput.actions.Disable();
@@ -353,6 +357,7 @@ public class PlayerController : MonoBehaviour
         if (punchInput.activeControl == Keyboard.current.zKey)
         {
             animator.SetBool("zkey", true);
+
         }
         else if (punchInput.activeControl == Keyboard.current.xKey)
         {
@@ -415,7 +420,13 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-    public void HPTakeDamage(float damage)
+
+    public void HPTakeDamage()
+    {
+
+    }
+
+    public void HPCaluteDamage(float damage)
     {
 
         if (!block)
@@ -430,6 +441,7 @@ public class PlayerController : MonoBehaviour
         }
 
         CurrentHP = Mathf.Clamp(CurrentHP, 0, HP);
+        Debug.Log(CurrentHP);
 
     }
 

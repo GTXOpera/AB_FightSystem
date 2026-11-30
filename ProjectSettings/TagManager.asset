@@ -9,6 +9,7 @@ TagManager:
   - Ground
   - HurtBox
   - Player2
+  - HitBox
   layers:
   - Default
   - TransparentFX

@@ -648,9 +648,41 @@ PrefabInstance:
       propertyPath: rival
       value: 
       objectReference: {fileID: 2120293896}
+    - target: {fileID: 515633747154765408, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
+      propertyPath: m_Layer
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 515633747154765408, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 2709860491456423703, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4296709204659756002, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5025034233995566616, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 5086927124241290399, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
       propertyPath: m_Name
       value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 5086927124241290399, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6447875111385705637, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6792772421400571634, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
+      propertyPath: m_IsTrigger
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8796391492279295703, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
       propertyPath: m_LocalPosition.x
@@ -952,11 +984,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 110732883784483755, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
       propertyPath: invertCtr
-      value: 1
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 515633747154765408, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
+      propertyPath: m_Layer
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 515633747154765408, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2709860491456423703, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
       propertyPath: m_Size.x
@@ -976,7 +1012,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5086927124241290399, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
       propertyPath: m_Name
-      value: Player (1)
+      value: Player2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5086927124241290399, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6447875111385705637, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
       propertyPath: m_Size.x
