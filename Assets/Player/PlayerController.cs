@@ -2,19 +2,13 @@ using System;
 using System.Collections.Generic;
 using System.Data.Common;
 using System.Net.Security;
-using Mono.Cecil;
 using NUnit.Framework;
-using UnityEditor.Animations;
-using UnityEditor.Build;
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UIElements;
 
 public class PlayerController : MonoBehaviour
 {
-
-
-
 
     public enum STATES
     {
@@ -189,8 +183,6 @@ public class PlayerController : MonoBehaviour
         switch (PlayerState)
         {
             case STATES.Idle:
-
-
                 if (Mathf.Abs(walkInput.x) > 0.1f)
                 {
                     PlayerState = STATES.Walk;
@@ -248,8 +240,6 @@ public class PlayerController : MonoBehaviour
                 {
                     PlayerState = STATES.Idle;
                 }
-
-
                 break;
             case STATES.Crouch:
                 if (playerinput.actions["Block"].WasReleasedThisFrame() || !crouched)
@@ -261,11 +251,6 @@ public class PlayerController : MonoBehaviour
                     PlayerState = STATES.Block;
 
                 }
-                // if (playerinput.actions["Punch"].WasPressedThisFrame())
-                // {
-                //     PlayerState = STATES.NormalAttack;
-                // }
-
                 break;
             case STATES.HitStun:
                 if (this.animator.GetCurrentAnimatorStateInfo(0).IsName("HitStun") || this.animator.GetCurrentAnimatorStateInfo(0).IsName("LowHitStun"))
@@ -273,8 +258,6 @@ public class PlayerController : MonoBehaviour
                     PlayerState = STATES.Idle;
                 }
 
-                break;
-            case STATES.CommandAttack:
                 break;
             case STATES.Block:
                 if (playerinput.actions["Block"].WasReleasedThisFrame())

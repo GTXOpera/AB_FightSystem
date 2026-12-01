@@ -183,6 +183,9 @@ public class MatchManager : MonoBehaviour
 
         else if (draw) centerText.text = "DRAW";
 
-        Debug.Log(endCount);
+        if (endCount <= 0)
+        {
+            Application.Quit();
+        }
     }
 }
