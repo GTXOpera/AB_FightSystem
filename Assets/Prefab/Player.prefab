@@ -543,9 +543,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cd590bb668e93a34a9dbbde39c5717cd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+  hurtBoxes:
+  - nombreZona: Head
+    hurtBoxObject: {fileID: 3067408260014992319}
+  - nombreZona: Shoulder
+    hurtBoxObject: {fileID: 7601310314762674547}
+  - nombreZona: Torso
+    hurtBoxObject: {fileID: 1240848245767165555}
+  - nombreZona: Legs
+    hurtBoxObject: {fileID: 113930221286700585}
   PlayerState: 0
   rival: {fileID: 0}
-  hitbox: {fileID: 2709860491456423703}
   JUMP: 630
   SPEED: 3
   HP: 100

@@ -14,6 +14,16 @@ public class PlayerController : MonoBehaviour
 {
 
 
+    [Serializable]
+    public struct HurtBoxEntry
+    {
+        public string nombreZona;          // Ej: Cabeza, Torso, Piernas Alta, Piernas Baja
+        public Collider2D hurtBoxObject;     // Arrastra aquí cada uno de tus 4 objetos
+    }
+
+    [Header("HurtBoxes")]
+    [SerializeField] private HurtBoxEntry[] hurtBoxes = new HurtBoxEntry[4];
+
     public enum STATES
     {
         Idle,
@@ -73,17 +83,15 @@ public class PlayerController : MonoBehaviour
         walkInput = playerinput.actions["Move"].ReadValue<Vector2>();
         UpdateState();
         RivalCheck();
+
+
         if (!ctrls)
         {
             playerinput.actions.Disable();
-            SPEED = 0;
-            JUMP = 0;
         }
         else
         {
             playerinput.actions.Enable();
-            SPEED = 3;
-            JUMP = 680;
         }
 
 
@@ -93,7 +101,6 @@ public class PlayerController : MonoBehaviour
 
     private void FixedUpdate()
     {
-
 
 
         if (animator.GetCurrentAnimatorStateInfo(0).IsName("Jab") || animator.GetCurrentAnimatorStateInfo(0).IsName("Kick"))
@@ -443,6 +450,15 @@ public class PlayerController : MonoBehaviour
         CurrentHP = Mathf.Clamp(CurrentHP, 0, HP);
         Debug.Log(CurrentHP);
 
+    }
+
+    void OnTriggerEnter2D(Collider2D hurtbox)
+    {
+
+        if (hurtbox.gameObject.tag == "HitBox")
+        {
+            Debug.Log(hurtBoxes);
+        }
     }
 
 }
