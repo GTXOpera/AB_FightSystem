@@ -108,7 +108,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &113576768500523235
 Transform:
   m_ObjectHideFlags: 0
@@ -599,6 +599,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
   PlayerState: 0
   playerinput: {fileID: 0}
+  animator: {fileID: 0}
   rival: {fileID: 0}
   hitbox: {fileID: 6422287848360635987}
   JUMP: 630
@@ -683,7 +684,7 @@ Animator:
   m_GameObject: {fileID: 5086927124241290399}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 0542f4649af288d4d937084722f84d71, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0

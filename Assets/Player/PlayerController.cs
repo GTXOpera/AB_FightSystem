@@ -34,7 +34,7 @@ public class PlayerController : MonoBehaviour
     private SpriteRenderer cl;
     public PlayerInput playerinput;
     private Vector2 walkInput;
-    private Animator animator;
+    public Animator animator;
     public Transform rival;
     private PlayerMoves playerMoves;
     public Hitbox hitbox;
@@ -96,28 +96,26 @@ public class PlayerController : MonoBehaviour
             playerinput.actions.Enable();
         }
 
-        if (ground) animator.SetBool("Air", false);
-        else if (!ground) animator.SetBool("Air", true);
-
-
-
         switch (PlayerState)
         {
             case STATES.Idle:
                 walk();
                 jump();
                 NormalAttack();
-                cl.color = Color.white;
                 animator.SetBool("Moving", false);
                 animator.SetBool("zkey", false);
                 animator.SetBool("xkey", false);
-
+                animator.SetBool("Air", false);
+                animator.SetBool("Crouch", false);
+                animator.SetBool("Block", false);
                 break;
             case STATES.Walk:
                 walk();
                 jump();
                 NormalAttack();
                 animator.SetBool("Moving", true);
+                animator.SetBool("Air", false);
+
 
                 break;
             case STATES.NormalAttack:
@@ -131,6 +129,37 @@ public class PlayerController : MonoBehaviour
                 crouch();
                 NormalAttack();
                 rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
+                animator.SetBool("Crouch", true);
+                if (playerinput.actions["Block"].IsPressed())
+                {
+                    animator.SetBool("Block", true);
+
+                }
+                else
+                {
+                    animator.SetBool("Block", false);
+                }
+                if (playerinput.actions["Punch"].activeControl == Keyboard.current.zKey)
+                {
+                    animator.SetBool("zkey", true);
+
+                }
+
+                else if (playerinput.actions["Punch"].activeControl == Keyboard.current.xKey)
+                {
+                    animator.SetBool("xkey", true);
+
+                }
+
+                else if (this.animator.GetCurrentAnimatorStateInfo(0).IsName("LowJab") || this.animator.GetCurrentAnimatorStateInfo(0).IsName("LowKick"))
+
+                {
+                    animator.SetBool("zkey", false);
+                    animator.SetBool("xkey", false);
+                }
+
+
+
                 break;
             case STATES.HitStun:
                 break;
@@ -139,14 +168,17 @@ public class PlayerController : MonoBehaviour
             case STATES.Block:
                 blocking();
                 crouch();
-                cl.color = Color.gold; //amarillo
+                animator.SetBool("Block", true);
+
+
                 break;
             case STATES.Air:
                 animator.SetBool("Moving", false);
+                animator.SetBool("Air", true);
+
 
                 NormalAttack();
                 rb.linearVelocity = new Vector2(rb.linearVelocity.x, rb.linearVelocity.y);
-                cl.color = Color.blue; //azul
                 break;
         }
     }
@@ -178,17 +210,11 @@ public class PlayerController : MonoBehaviour
                     PlayerState = STATES.Block;
                 }
 
-                // Para pasar   1                                                                                                                                                                                                                                                                            al estado de movimientos como comandos. Apena funciona, pero lo hace, no se como
+                // Para pasar al estado de movimientos como comandos. Apena funciona, pero lo hace, no se como
                 if (playerinput.actions["Punch"].WasPerformedThisFrame())
                 {
                     PlayerState = STATES.NormalAttack;
-
-                    if (Keyboard.current.xKey.IsPressed() && playerinput.actions["Command"].WasPressedThisFrame())
-                    {
-                        PlayerState = STATES.CommandAttack;
-                    }
                 }
-
                 break;
             case STATES.Walk:
                 if (!ground)
@@ -208,6 +234,7 @@ public class PlayerController : MonoBehaviour
                 if (playerinput.actions["Block"].IsPressed() && ground)
                 {
                     PlayerState = STATES.Block;
+
                 }
                 // if (playerinput.actions["Punch"].WasPressedThisFrame())
                 // {
@@ -232,6 +259,7 @@ public class PlayerController : MonoBehaviour
                 if (playerinput.actions["Block"].IsPressed() && crouched)
                 {
                     PlayerState = STATES.Block;
+
                 }
                 // if (playerinput.actions["Punch"].WasPressedThisFrame())
                 // {
@@ -240,6 +268,11 @@ public class PlayerController : MonoBehaviour
 
                 break;
             case STATES.HitStun:
+                if (this.animator.GetCurrentAnimatorStateInfo(0).IsName("HitStun") || this.animator.GetCurrentAnimatorStateInfo(0).IsName("LowHitStun"))
+                {
+                    PlayerState = STATES.Idle;
+                }
+
                 break;
             case STATES.CommandAttack:
                 break;
@@ -248,7 +281,7 @@ public class PlayerController : MonoBehaviour
                 {
                     PlayerState = STATES.Idle;
                 }
-                else if (playerinput.actions["Block"].WasReleasedThisFrame() && crouched)
+                else if (playerinput.actions["Block"].WasPressedThisFrame() && crouched)
                 {
                     PlayerState = STATES.Crouch;
                 }
@@ -321,7 +354,6 @@ public class PlayerController : MonoBehaviour
         if (playerinput.actions["Crouch"].IsPressed() && ground)
         {
             playerinput.actions["Jump"].Disable();
-            rb.transform.localScale = new Vector2(0.8f, 0.4f);
 
             crouched = true;
         }
@@ -329,7 +361,6 @@ public class PlayerController : MonoBehaviour
         else
         {
             playerinput.actions["Jump"].Enable();
-            rb.transform.localScale = new Vector2(0.8f, 0.8f);
             crouched = false;
         }
     }
@@ -433,7 +464,6 @@ public class PlayerController : MonoBehaviour
         }
 
         CurrentHP = Mathf.Clamp(CurrentHP, 0, HP);
-        Debug.Log(CurrentHP);
 
     }
 
