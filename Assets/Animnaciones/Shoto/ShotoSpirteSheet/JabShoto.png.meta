@@ -1,0 +1,670 @@
+fileFormatVersion: 2
+guid: fdb9943830df25541b2916bd08408577
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6296705991149348236
+    second: JabShoto_0
+  - first:
+      213: 5789042465976466684
+    second: JabShoto_1
+  - first:
+      213: 8645994377666225863
+    second: JabShoto_2
+  - first:
+      213: 6055954691516649548
+    second: JabShoto_3
+  - first:
+      213: -826956253414976549
+    second: JabShoto_4
+  - first:
+      213: 862035912730026455
+    second: JabShoto_5
+  - first:
+      213: 1672719037735233894
+    second: JabShoto_6
+  - first:
+      213: -2485037429464333499
+    second: JabShoto_7
+  - first:
+      213: 7883488774125176029
+    second: JabShoto_8
+  - first:
+      213: 7809352349545106821
+    second: JabShoto_9
+  - first:
+      213: 2868349160343251740
+    second: JabShoto_10
+  - first:
+      213: 414271238264733931
+    second: JabShoto_11
+  - first:
+      213: 8744852955924787786
+    second: JabShoto_12
+  - first:
+      213: -1125148768840246943
+    second: JabShoto_13
+  - first:
+      213: 205012028362343766
+    second: JabShoto_14
+  - first:
+      213: -5120882748633555220
+    second: JabShoto_15
+  - first:
+      213: 5903737671198618786
+    second: JabShoto_16
+  - first:
+      213: 7766505896167316739
+    second: JabShoto_17
+  - first:
+      213: 3961777903599987747
+    second: JabShoto_18
+  - first:
+      213: -4244466910575080733
+    second: JabShoto_19
+  - first:
+      213: -6568528663537638677
+    second: JabShoto_20
+  - first:
+      213: -2353907064823353346
+    second: JabShoto_21
+  - first:
+      213: -5806805339197086536
+    second: JabShoto_22
+  - first:
+      213: -7520072921936229299
+    second: JabShoto_23
+  - first:
+      213: -8075030335918336167
+    second: JabShoto_24
+  - first:
+      213: 6643371179705407633
+    second: JabShoto_25
+  - first:
+      213: -7688771389105050467
+    second: JabShoto_26
+  - first:
+      213: -5993836579792823752
+    second: JabShoto_27
+  - first:
+      213: 8524801266476242978
+    second: JabShoto_28
+  - first:
+      213: 5752051438016540882
+    second: JabShoto_29
+  - first:
+      213: -8968477743939417210
+    second: JabShoto_30
+  - first:
+      213: -1275699589648391537
+    second: JabShoto_31
+  - first:
+      213: -6853642457666849443
+    second: JabShoto_32
+  - first:
+      213: -6841045288354675909
+    second: JabShoto_33
+  - first:
+      213: -2139963742130518265
+    second: JabShoto_34
+  - first:
+      213: -4535376975184228499
+    second: JabShoto_35
+  - first:
+      213: -8630004659889411045
+    second: JabShoto_36
+  - first:
+      213: 6092297397668107974
+    second: JabShoto_37
+  - first:
+      213: 7411457206981742591
+    second: JabShoto_38
+  - first:
+      213: -5045141963279466997
+    second: JabShoto_39
+  - first:
+      213: -75733887039605560
+    second: JabShoto_40
+  - first:
+      213: -6081922303541946317
+    second: JabShoto_41
+  - first:
+      213: -5271160581150837732
+    second: JabShoto_42
+  - first:
+      213: -2575612214340986158
+    second: JabShoto_43
+  - first:
+      213: -3187207667201937483
+    second: JabShoto_44
+  - first:
+      213: -8583717196326529034
+    second: JabShoto_45
+  - first:
+      213: 6731233561906968464
+    second: JabShoto_46
+  - first:
+      213: 2614033934728646553
+    second: JabShoto_47
+  - first:
+      213: -6708551661942540390
+    second: JabShoto_48
+  - first:
+      213: -4757251401733981692
+    second: JabShoto_49
+  - first:
+      213: 8564520970495067716
+    second: JabShoto_50
+  - first:
+      213: -4663324628386515161
+    second: JabShoto_51
+  - first:
+      213: -3021030963199662778
+    second: JabShoto_52
+  - first:
+      213: 6560145912134573615
+    second: JabShoto_53
+  - first:
+      213: 7570300628504937313
+    second: JabShoto_54
+  - first:
+      213: 5459977796088711195
+    second: JabShoto_55
+  - first:
+      213: 6305794458780718361
+    second: JabShoto_56
+  - first:
+      213: -3236223551340334688
+    second: JabShoto_57
+  - first:
+      213: 5111693955134773199
+    second: JabShoto_58
+  - first:
+      213: -7034993494872983604
+    second: JabShoto_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 8192
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: JabShoto_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1600
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a187e234b9d98a0800000000000000
+      internalID: -6296705991149348236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JabShoto_1
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1600
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfcbd2e737fc65050800000000000000
+      internalID: 5789042465976466684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JabShoto_2
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 1600
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c6e1daf31ebcf770800000000000000
+      internalID: 8645994377666225863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JabShoto_3
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 1600
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c40d5b3c4b21b0450800000000000000
+      internalID: 6055954691516649548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JabShoto_4
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 1600
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3996e3baf0684f0800000000000000
+      internalID: -826956253414976549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JabShoto_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 800
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d127e9681196fb00800000000000000
+      internalID: 862035912730026455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JabShoto_6
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 800
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669ed353a11b63710800000000000000
+      internalID: 1672719037735233894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JabShoto_7
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 800
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5438a3bcf9f538dd0800000000000000
+      internalID: -2485037429464333499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JabShoto_8
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 800
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd4c2848547c76d60800000000000000
+      internalID: 7883488774125176029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JabShoto_9
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 800
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58d8f701694606c60800000000000000
+      internalID: 7809352349545106821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JabShoto_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1bac0a3d5c6ec720800000000000000
+      internalID: 2868349160343251740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JabShoto_11
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 0
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be04e6d0f79cfb500800000000000000
+      internalID: 414271238264733931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JabShoto_12
+      rect:
+        serializedVersion: 2
+        x: 1600
+        y: 0
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a42fbe26e65fb5970800000000000000
+      internalID: 8744852955924787786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JabShoto_13
+      rect:
+        serializedVersion: 2
+        x: 2400
+        y: 0
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1691fc1f72ba260f0800000000000000
+      internalID: -1125148768840246943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: JabShoto_14
+      rect:
+        serializedVersion: 2
+        x: 3200
+        y: 0
+        width: 800
+        height: 800
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65548358a5958d200800000000000000
+      internalID: 205012028362343766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f9c69e406f7194742aef20084e34e25f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":3.0},"gridSpriteSize":{"x":800.0,"y":800.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      JabShoto_0: -6296705991149348236
+      JabShoto_1: 5789042465976466684
+      JabShoto_10: 2868349160343251740
+      JabShoto_11: 414271238264733931
+      JabShoto_12: 8744852955924787786
+      JabShoto_13: -1125148768840246943
+      JabShoto_14: 205012028362343766
+      JabShoto_2: 8645994377666225863
+      JabShoto_3: 6055954691516649548
+      JabShoto_4: -826956253414976549
+      JabShoto_5: 862035912730026455
+      JabShoto_6: 1672719037735233894
+      JabShoto_7: -2485037429464333499
+      JabShoto_8: 7883488774125176029
+      JabShoto_9: 7809352349545106821
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

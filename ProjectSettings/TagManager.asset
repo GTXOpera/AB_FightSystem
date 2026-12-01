@@ -6,6 +6,10 @@ TagManager:
   tags:
   - LeftWall
   - RightWall
+  - Ground
+  - HurtBox
+  - Player2
+  - HitBox
   layers:
   - Default
   - TransparentFX
