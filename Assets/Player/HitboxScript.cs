@@ -23,13 +23,4 @@ public class Hitbox : MonoBehaviour
         target.HPCaluteDamage(currentMove.damage);
     }
 
-    public void TryPush(PlayerController target)
-    {
-        if (target == owner) return;
-        if (currentMove == null) return;
-        if (!alreadyHit.Add(target)) return;
-
-        target.CalculatedPush(currentMove.pushForce);
-
-    }
 }
