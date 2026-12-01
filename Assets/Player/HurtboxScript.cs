@@ -1,18 +1,19 @@
 using UnityEngine;
 
-public class HurtboxScript : MonoBehaviour
+public class Hurtbox : MonoBehaviour
 {
+    private PlayerController owner;
 
-
-
-    void Start()
+    private void Awake()
     {
-
+        owner = GetComponentInParent<PlayerController>();
     }
 
-
-    void Update()
+    private void OnTriggerEnter2D(Collider2D other)
     {
+        Hitbox hitbox = other.GetComponent<Hitbox>();
+        if (hitbox == null) return;
 
+        hitbox.TryHit(owner);
     }
 }

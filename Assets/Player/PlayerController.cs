@@ -14,15 +14,7 @@ public class PlayerController : MonoBehaviour
 {
 
 
-    [Serializable]
-    public struct HurtBoxEntry
-    {
-        public string nombreZona;          // Ej: Cabeza, Torso, Piernas Alta, Piernas Baja
-        public Collider2D hurtBoxObject;     // Arrastra aquí cada uno de tus 4 objetos
-    }
 
-    [Header("HurtBoxes")]
-    [SerializeField] private HurtBoxEntry[] hurtBoxes = new HurtBoxEntry[4];
 
     public enum STATES
     {
@@ -40,17 +32,19 @@ public class PlayerController : MonoBehaviour
     public STATES PlayerState;
     private Rigidbody2D rb;
     private SpriteRenderer cl;
-    private PlayerInput playerinput;
+    public PlayerInput playerinput;
     private Vector2 walkInput;
     private Animator animator;
     public Transform rival;
     private PlayerMoves playerMoves;
+    public Hitbox hitbox;
 
 
     public float JUMP = 680f;
     public float SPEED = 8f;
     public float HP = 100;
-    public float CurrentHP { get; private set; }
+    public float CurrentHP { get; set; }
+    private float position;
 
     public bool ground;
     private bool crouched;
@@ -67,6 +61,8 @@ public class PlayerController : MonoBehaviour
         animator = GetComponent<Animator>();
 
         playerMoves = GetComponent<PlayerMoves>();
+
+        hitbox.owner = this;
         CurrentHP = HP;
 
         if (invertCtr)
@@ -83,18 +79,6 @@ public class PlayerController : MonoBehaviour
         walkInput = playerinput.actions["Move"].ReadValue<Vector2>();
         UpdateState();
         RivalCheck();
-
-
-        if (!ctrls)
-        {
-            playerinput.actions.Disable();
-        }
-        else
-        {
-            playerinput.actions.Enable();
-        }
-
-
         // Debug.Log(rb.linearVelocity);
         // Debug.Log(PlayerState);
     }
@@ -111,6 +95,10 @@ public class PlayerController : MonoBehaviour
         {
             playerinput.actions.Enable();
         }
+
+        if (ground) animator.SetBool("Air", false);
+        else if (!ground) animator.SetBool("Air", true);
+
 
 
         switch (PlayerState)
@@ -154,6 +142,8 @@ public class PlayerController : MonoBehaviour
                 cl.color = Color.gold; //amarillo
                 break;
             case STATES.Air:
+                animator.SetBool("Moving", false);
+
                 NormalAttack();
                 rb.linearVelocity = new Vector2(rb.linearVelocity.x, rb.linearVelocity.y);
                 cl.color = Color.blue; //azul
@@ -363,11 +353,12 @@ public class PlayerController : MonoBehaviour
         var punchInput = playerinput.actions["Punch"];
         if (punchInput.activeControl == Keyboard.current.zKey)
         {
+            hitbox.currentMove = GetMove(false);
             animator.SetBool("zkey", true);
-
         }
         else if (punchInput.activeControl == Keyboard.current.xKey)
         {
+            hitbox.currentMove = GetMove(true);
             animator.SetBool("xkey", true);
         }
 
@@ -427,12 +418,6 @@ public class PlayerController : MonoBehaviour
         }
     }
 
-
-    public void HPTakeDamage()
-    {
-
-    }
-
     public void HPCaluteDamage(float damage)
     {
 
@@ -452,13 +437,15 @@ public class PlayerController : MonoBehaviour
 
     }
 
-    void OnTriggerEnter2D(Collider2D hurtbox)
+    private MoveData GetMove(bool kick)
     {
+        if (!ground)
+            return kick ? playerMoves.AirKick : playerMoves.Airjab;
 
-        if (hurtbox.gameObject.tag == "HitBox")
-        {
-            Debug.Log(hurtBoxes);
-        }
+        if (crouched)
+            return kick ? playerMoves.LowKick : playerMoves.LowJab;
+
+        return kick ? playerMoves.MidleKick : playerMoves.MidleJab;
     }
 
 }

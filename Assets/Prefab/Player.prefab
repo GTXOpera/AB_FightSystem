@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4103096261803301021}
   - component: {fileID: 4296709204659756002}
+  - component: {fileID: 525099336607192805}
   m_Layer: 2
   m_Name: LegsHurtBox
   m_TagString: HurtBox
@@ -78,6 +79,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 3.2633755, y: 2.3674812}
   m_EdgeRadius: 0
+--- !u!114 &525099336607192805
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 113930221286700585}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 301c765acbc902442be6b7dde931d6ed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Hurtbox
 --- !u!1 &515633747154765408
 GameObject:
   m_ObjectHideFlags: 0
@@ -88,6 +101,7 @@ GameObject:
   m_Component:
   - component: {fileID: 113576768500523235}
   - component: {fileID: 2709860491456423703}
+  - component: {fileID: 6422287848360635987}
   m_Layer: 0
   m_Name: HItBox
   m_TagString: HitBox
@@ -156,6 +170,20 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &6422287848360635987
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 515633747154765408}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e48cda22c2b687c40af18ea2028cc566, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Hitbox
+  owner: {fileID: 0}
+  currentMove: {fileID: 0}
 --- !u!1 &1240848245767165555
 GameObject:
   m_ObjectHideFlags: 0
@@ -166,6 +194,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4595339459002212541}
   - component: {fileID: 6792772421400571634}
+  - component: {fileID: 3369766699568685231}
   m_Layer: 2
   m_Name: TorsoHurtBox
   m_TagString: HurtBox
@@ -234,6 +263,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 2.2761774, y: 2.753551}
   m_EdgeRadius: 0
+--- !u!114 &3369766699568685231
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1240848245767165555}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 301c765acbc902442be6b7dde931d6ed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Hurtbox
 --- !u!1 &3067408260014992319
 GameObject:
   m_ObjectHideFlags: 0
@@ -244,6 +285,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6139877315778642949}
   - component: {fileID: 5025034233995566616}
+  - component: {fileID: 6003968463233518846}
   m_Layer: 2
   m_Name: HeadHurtBox
   m_TagString: HurtBox
@@ -312,6 +354,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.9664626, y: 1.13415}
   m_EdgeRadius: 0
+--- !u!114 &6003968463233518846
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3067408260014992319}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 301c765acbc902442be6b7dde931d6ed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Hurtbox
 --- !u!1 &5086927124241290399
 GameObject:
   m_ObjectHideFlags: 0
@@ -543,17 +597,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cd590bb668e93a34a9dbbde39c5717cd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
-  hurtBoxes:
-  - nombreZona: Head
-    hurtBoxObject: {fileID: 3067408260014992319}
-  - nombreZona: Shoulder
-    hurtBoxObject: {fileID: 7601310314762674547}
-  - nombreZona: Torso
-    hurtBoxObject: {fileID: 1240848245767165555}
-  - nombreZona: Legs
-    hurtBoxObject: {fileID: 113930221286700585}
   PlayerState: 0
+  playerinput: {fileID: 0}
   rival: {fileID: 0}
+  hitbox: {fileID: 6422287848360635987}
   JUMP: 630
   SPEED: 3
   HP: 100
@@ -658,6 +705,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1404016652286084765}
   - component: {fileID: 6447875111385705637}
+  - component: {fileID: 8726901676455094982}
   m_Layer: 2
   m_Name: ShouldersHurtBox
   m_TagString: HurtBox
@@ -726,3 +774,15 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 2.3729644, y: 1.4991163}
   m_EdgeRadius: 0
+--- !u!114 &8726901676455094982
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7601310314762674547}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 301c765acbc902442be6b7dde931d6ed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Hurtbox
