@@ -22,6 +22,12 @@ public class PlayerController : MonoBehaviour
         Air
     }
 
+    [Header("Entradas unificadas (teclado o IA)")]
+    public bool isAI = false;
+    [HideInInspector] public float inMoveX;
+    [HideInInspector] public bool inCrouch, inBlock, inJump, inJab, inKick;
+    private bool prevJab, prevKick, prevBlock;
+    private bool jabDown, kickDown, blockReleased;
 
     public STATES PlayerState;
     private Rigidbody2D rb;
@@ -48,6 +54,9 @@ public class PlayerController : MonoBehaviour
 
     void Start()
     {
+
+        if (isAI && playerinput != null) playerinput.enabled = false;
+
         rb = GetComponent<Rigidbody2D>();
         playerinput = GetComponent<PlayerInput>();
         animator = GetComponent<Animator>();
@@ -68,11 +77,9 @@ public class PlayerController : MonoBehaviour
     private void Update()
     {
         GroundCheck();
-        walkInput = playerinput.actions["Move"].ReadValue<Vector2>();
+        ReadInputs();
         UpdateState();
         RivalCheck();
-        // Debug.Log(rb.linearVelocity);
-        // Debug.Log(PlayerState);
     }
 
     private void FixedUpdate()
@@ -91,6 +98,10 @@ public class PlayerController : MonoBehaviour
         switch (PlayerState)
         {
             case STATES.Idle:
+                if (!isAI && Keyboard.current.xKey.IsPressed() && playerinput.actions["Command"].WasPressedThisFrame())
+                {
+                    PlayerState = STATES.CommandAttack;
+                }
                 walk();
                 jump();
                 NormalAttack();
@@ -282,7 +293,7 @@ public class PlayerController : MonoBehaviour
     }
     public void jump()
     {
-        if (playerinput.actions["Jump"].IsPressed())
+        if (inJump && !crouched && !block)
         {
             rb.AddForce(Vector2.up * JUMP);
         }
@@ -290,92 +301,50 @@ public class PlayerController : MonoBehaviour
 
     public void walk()
     {
-        var moveInput = playerinput.actions["Move"];
         rb.linearVelocity = new Vector2(walkInput.x * SPEED, rb.linearVelocity.y);
 
-        if (!mirror)
+        bool right = walkInput.x > 0.1f;
+        bool left = walkInput.x < -0.1f;
+        if (right || left)
         {
-            if (playerinput.actions["Move"].activeControl == Keyboard.current.rightArrowKey)
-            {
-                animator.SetBool("WalkF", true);
-                animator.SetBool("WalkB", false);
-
-            }
-
-            else if (playerinput.actions["Move"].activeControl == Keyboard.current.leftArrowKey)
-            {
-                animator.SetBool("WalkF", false);
-                animator.SetBool("WalkB", true);
-            }
-
+            bool forward = (right && !mirror) || (left && mirror);
+            animator.SetBool("WalkF", forward);
+            animator.SetBool("WalkB", !forward);
         }
-
-        else
-        {
-            if (playerinput.actions["Move"].activeControl == Keyboard.current.rightArrowKey)
-            {
-                animator.SetBool("WalkF", false);
-                animator.SetBool("WalkB", true);
-
-            }
-
-            else if (playerinput.actions["Move"].activeControl == Keyboard.current.leftArrowKey)
-            {
-                animator.SetBool("WalkF", true);
-                animator.SetBool("WalkB", false);
-            }
-
-        }
-
-
     }
 
     public void crouch()
     {
-        if (playerinput.actions["Crouch"].IsPressed() && ground)
+        if (inCrouch && ground)
         {
-            playerinput.actions["Jump"].Disable();
-
+            rb.transform.localScale = new Vector2(0.8f, 0.4f);
             crouched = true;
         }
-
         else
         {
-            playerinput.actions["Jump"].Enable();
+            rb.transform.localScale = new Vector2(0.8f, 0.8f);
             crouched = false;
         }
     }
 
     public void blocking()
     {
-        if (playerinput.actions["Block"].IsPressed() && ground)
-        {
-            playerinput.actions["Jump"].Disable();
-            block = true;
-        }
-        else
-        {
-            playerinput.actions["Jump"].Enable();
-            block = false;
-        }
+        block = inBlock && ground;
     }
 
     public void NormalAttack()
     {
-        var punchInput = playerinput.actions["Punch"];
-        if (punchInput.activeControl == Keyboard.current.zKey)
+        if (inJab)
         {
-            hitbox.currentMove = GetMove(false);
+            hitbox.currentMove = GetMove(false);   // si ya aplicaste lo de hitbox/hurtbox
             animator.SetBool("zkey", true);
         }
-        else if (punchInput.activeControl == Keyboard.current.xKey)
+        else if (inKick)
         {
             hitbox.currentMove = GetMove(true);
             animator.SetBool("xkey", true);
         }
-
     }
-
     public void SpecialAttack()
     {
         var command = playerinput.actions["Command"];
@@ -457,6 +426,40 @@ public class PlayerController : MonoBehaviour
             return kick ? playerMoves.LowKick : playerMoves.LowJab;
 
         return kick ? playerMoves.MidleKick : playerMoves.MidleJab;
+    }
+
+    private bool IsAttackAnim()
+    {
+        var s = animator.GetCurrentAnimatorStateInfo(0);
+        return s.IsName("Jab") || s.IsName("Kick");
+    }
+
+    private void ReadInputs()
+    {
+        if (!isAI)
+        {
+            var punch = playerinput.actions["Punch"];
+            inMoveX = playerinput.actions["Move"].ReadValue<Vector2>().x;
+            inCrouch = playerinput.actions["Crouch"].IsPressed();
+            inBlock = playerinput.actions["Block"].IsPressed();
+            inJump = playerinput.actions["Jump"].IsPressed();
+            inJab = punch.IsPressed() && punch.activeControl == Keyboard.current.zKey;
+            inKick = punch.IsPressed() && punch.activeControl == Keyboard.current.xKey;
+        }
+
+        // Reemplaza el actions.Disable()/Enable(): sin controles o en pleno golpe, todo en cero
+        if (!ctrls || IsAttackAnim())
+        {
+            inMoveX = 0f;
+            inCrouch = inBlock = inJump = inJab = inKick = false;
+        }
+
+        jabDown = inJab && !prevJab;
+        kickDown = inKick && !prevKick;
+        blockReleased = !inBlock && prevBlock;
+        prevJab = inJab; prevKick = inKick; prevBlock = inBlock;
+
+        walkInput = new Vector2(inMoveX, 0f);
     }
 
 }

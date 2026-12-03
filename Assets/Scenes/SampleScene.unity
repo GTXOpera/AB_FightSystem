@@ -1339,6 +1339,8 @@ MonoBehaviour:
   ShotoAOC: {fileID: 22100000, guid: bcbc25e03a44dfb478686b47b6b996f2, type: 2}
   player1: {fileID: 1700300833}
   player2: {fileID: 2120293900}
+  player: {fileID: 0}
+  bot: {fileID: 0}
   MCallejon: {fileID: 8300000, guid: 3feb6db66846a68448c943cbae90a0c5, type: 3}
   MCementeiro: {fileID: 8300000, guid: 070f05b01b48a5e4ba3698b80c68255b, type: 3}
   MEstacion: {fileID: 8300000, guid: bfa522bf1b573a64dae0b1f02108b9fa, type: 3}
@@ -2142,11 +2144,19 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5086927124241290399, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2120293901}
   m_SourcePrefab: {fileID: 100100000, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
 --- !u!4 &2120293896 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8796391492279295703, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
+  m_PrefabInstance: {fileID: 2120293895}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &2120293897 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5086927124241290399, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
   m_PrefabInstance: {fileID: 2120293895}
   m_PrefabAsset: {fileID: 0}
 --- !u!114 &2120293900 stripped
@@ -2154,12 +2164,30 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 110732883784483755, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
   m_PrefabInstance: {fileID: 2120293895}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 2120293897}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: cd590bb668e93a34a9dbbde39c5717cd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+--- !u!114 &2120293901
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2120293897}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf5779746663f964095c16762f3155ac, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AIController
+  attackRange: 2
+  tooCloseRange: 0.8
+  aggression: 0.6
+  blockChance: 0.5
+  decisionInterval: 0.2
+  attackCooldown: 0.6
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
