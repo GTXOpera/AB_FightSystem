@@ -14,25 +14,29 @@ public class StageSelectionManager : MonoBehaviour
 
     public GameObject stageSelectPanel;
     public GameObject characterSelectPanel;
-
     public void SelectStage1()
     {
         SelectStage(0);
+        GameManager.Instance.stageSelection = "Callejon";
     }
 
     public void SelectStage2()
     {
         SelectStage(1);
+        GameManager.Instance.stageSelection = "Cementerio";
     }
 
     public void SelectStage3()
     {
         SelectStage(2);
+        GameManager.Instance.stageSelection = "Estacion";
+
+
     }
 
-   
 
-    void SelectStage(int index)
+
+    public void SelectStage(int index)
     {
         stageName.text = stageNames[index];
         stageName.enabled = true;
@@ -42,6 +46,7 @@ public class StageSelectionManager : MonoBehaviour
             stagePreview.sprite = stageSprites[index];
             stagePreview.enabled = true;
         }
+
     }
 
     public void BackToCharacterSelect()
@@ -52,6 +57,7 @@ public class StageSelectionManager : MonoBehaviour
     public void ConfirmStage()
     {
         SceneManager.LoadScene("SampleScene");
+
     }
     void Start()
     {

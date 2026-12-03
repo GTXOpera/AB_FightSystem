@@ -36,21 +36,30 @@ public class CharacterSelectionManager : MonoBehaviour
     public void SelectCharacter1()
     {
         SelectCharacter(0);
+        Debug.Log("Personaje 1");
+        GameManager.Instance.characterSelection = "Boxer";
+
     }
 
     public void SelectCharacter2()
     {
         SelectCharacter(1);
+        Debug.Log("Personaje 2");
+        GameManager.Instance.characterSelection = "Shoto";
     }
 
     public void SelectCharacter3()
     {
         SelectCharacter(2);
+
+        Debug.Log("Personaje 3");
     }
 
     public void SelectCharacter4()
     {
         SelectCharacter(3);
+
+        Debug.Log("Personaje 4");
     }
 
     void SelectCharacter(int index)

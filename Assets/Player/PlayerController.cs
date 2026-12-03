@@ -25,7 +25,6 @@ public class PlayerController : MonoBehaviour
 
     public STATES PlayerState;
     private Rigidbody2D rb;
-    private SpriteRenderer cl;
     public PlayerInput playerinput;
     private Vector2 walkInput;
     public Animator animator;
@@ -50,7 +49,6 @@ public class PlayerController : MonoBehaviour
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
-        cl = GetComponent<SpriteRenderer>();
         playerinput = GetComponent<PlayerInput>();
         animator = GetComponent<Animator>();
 

@@ -1,2 +1,18 @@
 fileFormatVersion: 2
 guid: b08e00586bc23c8478b07613a9dc4d88
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - stagePreview: {instanceID: 0}
+  - stageName: {instanceID: 0}
+  - stageSelectPanel: {instanceID: 0}
+  - characterSelectPanel: {instanceID: 0}
+  - Cementerio: {fileID: 5070735608375788840, guid: 58627eceb8843d942bc0d8f034cc0a91, type: 3}
+  - Callejon: {fileID: 5184723903012410871, guid: 10fd016507902f6408902a34f21fc19b, type: 3}
+  - Policia: {fileID: 5852388240541161533, guid: 18912bdc3f942984e93fd344c549085d, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

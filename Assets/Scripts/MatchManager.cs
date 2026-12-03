@@ -16,9 +16,31 @@ public class MatchManager : MonoBehaviour
         OFF
     }
 
+
+    [Header("Spawn Points")]
+
+    [SerializeField] private RuntimeAnimatorController BoxerAOC;
+    [SerializeField] private RuntimeAnimatorController ShotoAOC;
+
+
     public PlayerController player1;
     public PlayerController player2;
+
+    public Animator player;
+    public Animator bot;
     private FSTATE matchState;
+
+
+    public AudioClip MCallejon;
+    public AudioClip MCementeiro;
+    public AudioClip MEstacion;
+
+    public Sprite Callejon;
+    public Sprite Policia;
+    public Sprite Cementerio;
+
+    public SpriteRenderer background;
+    public AudioSource OST;
 
     public Image Player2Bar;
     public Image Player1Bar;
@@ -38,9 +60,12 @@ public class MatchManager : MonoBehaviour
 
     void Start()
     {
+
+        player = GetComponent<Animator>();
+        SetCharacterStage();
+
         HPplayer1 = player1.CurrentHP;
         HPplayer2 = player2.CurrentHP;
-
 
     }
 
@@ -57,28 +82,21 @@ public class MatchManager : MonoBehaviour
         {
             case FSTATE.START:
                 startMatch();
-                player1.playerinput.actions.Disable();
-                player2.playerinput.actions.Disable();
-
+                SetControls(false);
                 break;
 
             case FSTATE.MIDLE:
                 centerText.enabled = false;
-                player1.playerinput.actions.Enable();
-                player2.playerinput.actions.Enable();
+                SetControls(true);
                 FillBar();
                 CheckWinner();
                 Timer();
                 break;
+
             case FSTATE.END:
                 centerText.enabled = true;
-                player1.playerinput.actions.Disable();
-                player2.playerinput.actions.Disable();
+                SetControls(false);
                 endMatch();
-
-                break;
-            case FSTATE.OFF:
-                Application.Quit();
                 break;
         }
     }
@@ -129,6 +147,47 @@ public class MatchManager : MonoBehaviour
 
 
 
+    }
+
+    private RuntimeAnimatorController GetController(string character)
+    {
+        switch (character)
+        {
+            case "Shoto": return ShotoAOC;
+            default: return BoxerAOC;      // "Boxer" o vacío
+        }
+    }
+
+    public void SetCharacterStage()
+    {
+        GameManager settings = GameManager.Instance;
+        string character = settings != null ? settings.characterSelection : "Boxer";
+        string stage = settings != null ? settings.stageSelection : "Callejon";
+
+        // Personajes: un Animator por jugador
+        player1.GetComponent<Animator>().runtimeAnimatorController = GetController(character);
+
+        string rivalCharacter = Random.value < 0.5f ? "Boxer" : "Shoto";   // cámbialo si quieres otra regla
+        player2.GetComponent<Animator>().runtimeAnimatorController = GetController(rivalCharacter);
+
+        // Escenario
+        switch (stage)
+        {
+            case "Cementerio":
+                background.sprite = Cementerio;
+                OST.clip = MCementeiro;
+                break;
+            case "Estacion":
+                background.sprite = Policia;
+                OST.clip = MEstacion;
+                break;
+            default:                        // "Callejon" o vacío
+                background.sprite = Callejon;
+                OST.clip = MCallejon;
+                break;
+        }
+
+        OST.Play();
     }
     public void CheckWinner()
     {
@@ -187,5 +246,11 @@ public class MatchManager : MonoBehaviour
         {
             Application.Quit();
         }
+    }
+
+    private void SetControls(bool on)
+    {
+        player1.ctrls = on;
+        player2.ctrls = on;
     }
 }
