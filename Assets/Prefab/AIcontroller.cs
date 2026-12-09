@@ -38,9 +38,11 @@ public class AIController : MonoBehaviour
 
     private void Update()
     {
-        float dx = pc.rival.position.x - transform.position.x;
-        float dir = Mathf.Sign(dx);
+        float dx   = pc.rival.position.x - transform.position.x;
+        float dir  = Mathf.Sign(dx);
         float dist = Mathf.Abs(dx);
+
+        Debug.DrawLine(transform.position, Vector3.forward, Color.red, attackRange);
 
         if (Time.time >= nextDecision)
         {
@@ -53,16 +55,16 @@ public class AIController : MonoBehaviour
         {
             pendingAttack = false;
             if (pendingKick) kickUntil = Time.time + HOLD;
-            else jabUntil = Time.time + HOLD;
+            else             jabUntil  = Time.time + HOLD;
         }
 
         // Escribir las entradas del PlayerController
-        pc.inMoveX = moveIntent * dir;
-        pc.inBlock = Time.time < blockUntil;
+        pc.inMoveX  = moveIntent * dir;
+        pc.inBlock  = Time.time < blockUntil;
         pc.inCrouch = Time.time < crouchUntil;
-        pc.inJab = Time.time < jabUntil;
-        pc.inKick = Time.time < kickUntil;
-        pc.inJump = false;
+        pc.inJab    = Time.time < jabUntil;
+        pc.inKick   = Time.time < kickUntil;
+        pc.inJump   = false;
     }
 
     private void Decide(float dist)

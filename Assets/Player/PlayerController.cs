@@ -73,13 +73,14 @@ public class PlayerController : MonoBehaviour
 
     }
 
-    // Update is called once per frame
     private void Update()
     {
         GroundCheck();
         ReadInputs();
         UpdateState();
         RivalCheck();
+
+        Debug.Log(PlayerState);
     }
 
     private void FixedUpdate()
@@ -111,6 +112,7 @@ public class PlayerController : MonoBehaviour
                 animator.SetBool("Air", false);
                 animator.SetBool("Crouch", false);
                 animator.SetBool("Block", false);
+                block = false;
                 break;
             case STATES.Walk:
                 walk();
@@ -125,15 +127,13 @@ public class PlayerController : MonoBehaviour
                 NormalAttack();
                 rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
 
-                // playerinput.actions.Disable();
-                // animator.SetBool("zkey", true);
                 break;
             case STATES.Crouch:
                 crouch();
                 NormalAttack();
                 rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
                 animator.SetBool("Crouch", true);
-                if (playerinput.actions["Block"].IsPressed())
+                if (inBlock)
                 {
                     animator.SetBool("Block", true);
 
@@ -202,17 +202,16 @@ public class PlayerController : MonoBehaviour
                     PlayerState = STATES.Air;
                 }
 
-                if (playerinput.actions["Crouch"].IsPressed() && ground)
+                if (inCrouch && ground)
                 {
                     PlayerState = STATES.Crouch;
                 }
-                if (playerinput.actions["Block"].IsPressed() && ground)
+                if (inBlock && ground)
                 {
                     PlayerState = STATES.Block;
                 }
 
-                // Para pasar al estado de movimientos como comandos. Apena funciona, pero lo hace, no se como
-                if (playerinput.actions["Punch"].WasPerformedThisFrame())
+                if (jabDown || kickDown)
                 {
                     PlayerState = STATES.NormalAttack;
                 }
@@ -228,20 +227,15 @@ public class PlayerController : MonoBehaviour
                     PlayerState = STATES.Idle;
                 }
 
-                if (playerinput.actions["Crouch"].IsPressed() && ground)
+                if (inCrouch && ground)
                 {
                     PlayerState = STATES.Crouch;
                 }
-                if (playerinput.actions["Block"].IsPressed() && ground)
+                if (inBlock && ground)
                 {
                     PlayerState = STATES.Block;
 
                 }
-                // if (playerinput.actions["Punch"].WasPressedThisFrame())
-                // {
-                //     PlayerState = STATES.NormalAttack;
-                // }
-
                 break;
             case STATES.NormalAttack:
 
@@ -251,11 +245,11 @@ public class PlayerController : MonoBehaviour
                 }
                 break;
             case STATES.Crouch:
-                if (playerinput.actions["Block"].WasReleasedThisFrame() || !crouched)
+                if (blockReleased || !crouched)
                 {
                     PlayerState = STATES.Idle;
                 }
-                if (playerinput.actions["Block"].IsPressed() && crouched)
+                if (inBlock && crouched)
                 {
                     PlayerState = STATES.Block;
 
@@ -269,7 +263,7 @@ public class PlayerController : MonoBehaviour
 
                 break;
             case STATES.Block:
-                if (playerinput.actions["Block"].WasReleasedThisFrame())
+                if (blockReleased)
                 {
                     PlayerState = STATES.Idle;
                 }
@@ -283,11 +277,6 @@ public class PlayerController : MonoBehaviour
                 {
                     PlayerState = STATES.Idle;
                 }
-                // if (playerinput.actions["Punch"].WasPressedThisFrame())
-                // {
-                //     PlayerState = STATES.NormalAttack;
-                // }
-
                 break;
         }
     }
@@ -317,12 +306,10 @@ public class PlayerController : MonoBehaviour
     {
         if (inCrouch && ground)
         {
-            rb.transform.localScale = new Vector2(0.8f, 0.4f);
             crouched = true;
         }
         else
         {
-            rb.transform.localScale = new Vector2(0.8f, 0.8f);
             crouched = false;
         }
     }
@@ -408,11 +395,12 @@ public class PlayerController : MonoBehaviour
         }
         else
         {
-            damage *= 1 - 0.25f;
+            damage = 1;
 
             CurrentHP -= damage;
         }
 
+        Debug.Log(damage);
         CurrentHP = Mathf.Clamp(CurrentHP, 0, HP);
 
     }

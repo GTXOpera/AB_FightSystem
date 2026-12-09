@@ -923,7 +923,7 @@ AudioSource:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 770946482}
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
@@ -2042,6 +2042,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 22100000, guid: bcbc25e03a44dfb478686b47b6b996f2, type: 2}
     - target: {fileID: 110732883784483755, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
+      propertyPath: isAI
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 110732883784483755, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
       propertyPath: ctrls
       value: 1
       objectReference: {fileID: 0}
@@ -2064,6 +2068,10 @@ PrefabInstance:
     - target: {fileID: 515633747154765408, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1092977148285590072, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
+      propertyPath: m_Constraints
+      value: 7
       objectReference: {fileID: 0}
     - target: {fileID: 2709860491456423703, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
       propertyPath: m_Size.x
@@ -2103,11 +2111,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8796391492279295703, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 5.89
+      value: 5.72
       objectReference: {fileID: 0}
     - target: {fileID: 8796391492279295703, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.44
+      value: -0.64
       objectReference: {fileID: 0}
     - target: {fileID: 8796391492279295703, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2146,7 +2154,7 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 5086927124241290399, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
-      insertIndex: -1
+      insertIndex: 5
       addedObject: {fileID: 2120293901}
   m_SourcePrefab: {fileID: 100100000, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
 --- !u!4 &2120293896 stripped
@@ -2182,12 +2190,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cf5779746663f964095c16762f3155ac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AIController
-  attackRange: 2
-  tooCloseRange: 0.8
-  aggression: 0.6
-  blockChance: 0.5
+  attackRange: 2.5
+  tooCloseRange: 3
+  aggression: 0.5
+  blockChance: 0.8
   decisionInterval: 0.2
-  attackCooldown: 0.6
+  attackCooldown: 0.4
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

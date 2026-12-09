@@ -1,5 +1,6 @@
 
 using UnityEngine;
+using UnityEditor;
 using UnityEngine.UI;
 using TMPro;
 using UnityEngine.Audio;
@@ -50,14 +51,14 @@ public class CharacterSelectionManager : MonoBehaviour
 
     public void SelectCharacter3()
     {
-        SelectCharacter(2);
+        //SelectCharacter(2);
 
         Debug.Log("Personaje 3");
     }
 
     public void SelectCharacter4()
     {
-        SelectCharacter(3);
+        //SelectCharacter(3);
 
         Debug.Log("Personaje 4");
     }

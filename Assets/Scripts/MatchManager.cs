@@ -72,8 +72,6 @@ public class MatchManager : MonoBehaviour
     void Update()
     {
         UpdateState();
-        Debug.Log(matchState);
-
     }
 
     void FixedUpdate()
