@@ -923,7 +923,7 @@ AudioSource:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 770946482}
-  m_Enabled: 0
+  m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
   m_audioClip: {fileID: 0}
@@ -1359,6 +1359,7 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 3e4bc0119bbc2b444bee609ad9fd7db0, type: 3}
   - {fileID: 8300000, guid: b384d40e693333343bf1d3b004679d86, type: 3}
   - {fileID: 8300000, guid: ed07f1b60c083784984edda205cd6cdf, type: 3}
+  resetGame: {fileID: 0}
   narrator: {fileID: 1452132335}
   Callejon: {fileID: 5184723903012410871, guid: 10fd016507902f6408902a34f21fc19b, type: 3}
   Policia: {fileID: 5852388240541161533, guid: 18912bdc3f942984e93fd344c549085d, type: 3}
@@ -1369,6 +1370,9 @@ MonoBehaviour:
   Player1Bar: {fileID: 67059048}
   timerText: {fileID: 832985805}
   centerText: {fileID: 1653249743}
+  P2win: 0
+  P1win: 0
+  draw: 0
 --- !u!114 &987920599
 MonoBehaviour:
   m_ObjectHideFlags: 0
