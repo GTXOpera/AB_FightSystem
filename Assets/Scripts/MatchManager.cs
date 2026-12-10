@@ -1,9 +1,8 @@
-using System.Text.RegularExpressions;
+using System.Collections;
 using TMPro;
-using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
-
 public class MatchManager : MonoBehaviour
 {
 
@@ -35,6 +34,11 @@ public class MatchManager : MonoBehaviour
     public AudioClip MCementeiro;
     public AudioClip MEstacion;
 
+    public AudioClip[] startMatchClip;
+    public AudioClip[] endMatchClip;
+    public AudioClip resetGame;
+    public AudioSource narrator;
+
     public Sprite Callejon;
     public Sprite Policia;
     public Sprite Cementerio;
@@ -48,24 +52,25 @@ public class MatchManager : MonoBehaviour
 
     public TMP_Text centerText;
 
-    private bool P2win = false;
-    private bool P1win = false;
-    private bool draw = false;
+    public bool P2win = false;
+    public bool P1win = false;
+    public bool draw = false;
     private float HPplayer1;
     private float HPplayer2;
     private float TIME = 99.0f;
     float count = 3f;
-    float endCount = 2.5f;
-
+    // float endCount = 2.5f;
+    // int num = 0;
+    // int Snum = 0;
+    private bool timedOut;
 
     void Start()
     {
-
-        player = GetComponent<Animator>();
         SetCharacterStage();
 
         HPplayer1 = player1.CurrentHP;
         HPplayer2 = player2.CurrentHP;
+        NarratorStartMatch();
 
     }
 
@@ -108,9 +113,11 @@ public class MatchManager : MonoBehaviour
                 if (count <= 0) matchState = FSTATE.MIDLE;
                 break;
             case FSTATE.MIDLE:
-                if (P1win || P2win) matchState = FSTATE.END;
-                break;
-            case FSTATE.END:
+                if (P1win || P2win)
+                {
+                    matchState = FSTATE.END;
+                    StartCoroutine(EndSequence());
+                }
                 break;
         }
 
@@ -200,19 +207,15 @@ public class MatchManager : MonoBehaviour
 
         else if (HPplayer1 <= 0 && HPplayer2 <= 0)
         {
-
+            draw = true;
         }
 
         if (TIME < 0)
         {
-            if (HPplayer1 > HPplayer2)
-            {
-                P1win = true;
-            }
-            else
-            {
-                P2win = true;
-            }
+            timedOut = true;
+            if (HPplayer1 > HPplayer2) P1win = true;
+            else if (HPplayer2 > HPplayer1) P2win = true;
+            else draw = true;
         }
     }
 
@@ -232,18 +235,51 @@ public class MatchManager : MonoBehaviour
 
     public void endMatch()
     {
-        endCount -= Time.deltaTime;
-
         if (P1win) centerText.text = "PLAYER 1 WINS";
-
         else if (P2win) centerText.text = "PLAYER 2 WINS";
-
         else if (draw) centerText.text = "DRAW";
+    }
 
-        if (endCount <= 0)
+    public void NarratorStartMatch()
+    {
+        narrator.clip = startMatchClip[Random.Range(0, startMatchClip.Length)];
+        narrator.Play();
+    }
+
+    private IEnumerator EndSequence()
+    {
+        if (timedOut) yield return PlayNarrator(endMatchClip[6]);
+        yield return PlayNarrator(GetEndClip());
+        yield return PlayNarrator(resetGame);
+        yield return new WaitForSecondsRealtime(0.5f);
+        SceneManager.LoadScene("MainMenu");
+    }
+
+    private IEnumerator PlayNarrator(AudioClip clip)
+    {
+        if (clip == null)
         {
-            Application.Quit();
+            Debug.LogWarning("Falta un clip del narrador en el Inspector");
+            yield break;
         }
+
+        narrator.Stop();
+        narrator.clip = clip;
+        narrator.Play();
+        yield return new WaitForSecondsRealtime(clip.length);
+    }
+
+    private AudioClip GetEndClip()
+    {
+        if (draw) return endMatchClip[3];
+
+        if (P1win)
+        {
+            bool perfect = player1.CurrentHP >= player1.HP;
+            return perfect ? endMatchClip[0] : endMatchClip[Random.Range(1, 3)]; 
+        }
+
+        return endMatchClip[Random.Range(3, 6)];
     }
 
     private void SetControls(bool on)

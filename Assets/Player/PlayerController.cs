@@ -79,8 +79,6 @@ public class PlayerController : MonoBehaviour
         ReadInputs();
         UpdateState();
         RivalCheck();
-
-        Debug.Log(PlayerState);
     }
 
     private void FixedUpdate()

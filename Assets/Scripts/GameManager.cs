@@ -18,11 +18,4 @@ public class GameManager : MonoBehaviour
         Instance = this;
         DontDestroyOnLoad(gameObject);
     }
-
-    // Update is called once per frame
-    void FixedUpdate()
-    {
-        Debug.Log(stageSelection);
-        Debug.Log(characterSelection);
-    }
 }

@@ -7,9 +7,13 @@ using UnityEngine.Audio;
 
 public class CharacterSelectionManager : MonoBehaviour
 {
+
+
     public Image characterFoto;
     public TMP_Text characterNombre;
     public Sprite[] characterSprites;
+    public AudioClip[] narratorClip;
+    public AudioSource narrator;
     public string[] characterNames;
     public GameObject characterSelectPanel;
     public GameObject stageSelectPanel;
@@ -18,8 +22,15 @@ public class CharacterSelectionManager : MonoBehaviour
     public AudioMixer audioMixer;
     public Image stagePreview;
     public GameObject controlsPanel;
+    private int num = 0;
 
+    void Start()
+    {
+        num = Random.Range(0, 2);
 
+        narrator.clip = narratorClip[num];
+        narrator.Play();
+    }
     public void ConfirmSelection()
     {
         stagePreview.enabled = false;
