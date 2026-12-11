@@ -27,7 +27,7 @@ Transform:
   m_GameObject: {fileID: 113930221286700585}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0.495, y: -0.679, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -108,7 +108,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &113576768500523235
 Transform:
   m_ObjectHideFlags: 0
@@ -158,7 +158,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.5197923, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0, y: 0}
@@ -168,7 +168,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 2.0395846, y: 1}
   m_EdgeRadius: 0
 --- !u!114 &6422287848360635987
 MonoBehaviour:
@@ -597,6 +597,13 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: cd590bb668e93a34a9dbbde39c5717cd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
+  isAI: 0
+  inMoveX: 0
+  inCrouch: 0
+  inBlock: 0
+  inJump: 0
+  inJab: 0
+  inKick: 0
   PlayerState: 0
   playerinput: {fileID: 0}
   animator: {fileID: 0}
@@ -684,7 +691,7 @@ Animator:
   m_GameObject: {fileID: 5086927124241290399}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 22100000, guid: 00eef15f72c5a8e4bb212b559c1d831d, type: 2}
+  m_Controller: {fileID: 22100000, guid: bcbc25e03a44dfb478686b47b6b996f2, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0

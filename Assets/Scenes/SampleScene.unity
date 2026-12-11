@@ -1359,7 +1359,7 @@ MonoBehaviour:
   - {fileID: 8300000, guid: 3e4bc0119bbc2b444bee609ad9fd7db0, type: 3}
   - {fileID: 8300000, guid: b384d40e693333343bf1d3b004679d86, type: 3}
   - {fileID: 8300000, guid: ed07f1b60c083784984edda205cd6cdf, type: 3}
-  resetGame: {fileID: 0}
+  resetGame: {fileID: 8300000, guid: 91655074223c0be43bb1e4a053a16408, type: 3}
   narrator: {fileID: 1452132335}
   Callejon: {fileID: 5184723903012410871, guid: 10fd016507902f6408902a34f21fc19b, type: 3}
   Policia: {fileID: 5852388240541161533, guid: 18912bdc3f942984e93fd344c549085d, type: 3}
@@ -2220,7 +2220,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1092977148285590072, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
       propertyPath: m_Constraints
-      value: 7
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 2709860491456423703, guid: 18fdb76d1576b1f43914d41f1be3e98d, type: 3}
       propertyPath: m_Size.x
